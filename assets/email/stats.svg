@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="276" viewBox="0 0 540 276" role="img" aria-labelledby="title desc">
   <title id="title">PinguApps | Packages and GitHub activity</title>
-  <desc id="desc">182,400 NuGet downloads across 29 published packages. 18,810 all-time GitHub profile contributions, including shared private counts. 8,443 contributions from 16 Dec 2025 to 15 Dec 2026, grouped into Monday-start weeks; boundary weeks may be partial. Updated 15 Dec 2026 UTC.</desc>
+  <desc id="desc">183,078 NuGet downloads across 29 published packages. 18,934 all-time GitHub profile contributions, including shared private counts. 8,567 contributions from 16 Dec 2025 to 15 Dec 2026, grouped into Monday-start weeks; boundary weeks may be partial. Updated 15 Dec 2026 UTC.</desc>
   <rect x=".5" y=".5" width="539" height="275" rx="12" fill="#181413" stroke="#352027"/>
   <path d="M12.5 .5A12 12 0 0 0 .5 12.5V263.5A12 12 0 0 0 12.5 275.5C8.5 275.5 6.5 270 6.5 263.5V12.5C6.5 6 8.5 .5 12.5 .5Z" fill="#EF4444"/>
   <g font-family="DejaVu Sans,Arial,sans-serif">
     <g font-size="26" font-weight="700" fill="#F1F1F3" text-anchor="middle">
-      <text x="106" y="43">182,400</text><text x="270" y="43">29</text><text x="434" y="43">18,810</text>
+      <text x="106" y="43">183,078</text><text x="270" y="43">29</text><text x="434" y="43">18,934</text>
     </g>
     <g font-size="14" fill="#A4A4AE" text-anchor="middle">
       <text x="106" y="66">NuGet</text><text x="106" y="83">downloads</text>
@@ -60,14 +60,14 @@
 <rect class="week-bar" x="418.868" y="160.526" width="6.623" height="47.474" rx="1" data-date="2026-10-05" data-count="536"><title>Week of 2026-10-05: 536 contributions</title></rect>
 <rect class="week-bar" x="427.698" y="166.106" width="6.623" height="41.894" rx="1" data-date="2026-10-12" data-count="473"><title>Week of 2026-10-12: 473 contributions</title></rect>
 <rect class="week-bar" x="436.528" y="155.654" width="6.623" height="52.346" rx="1" data-date="2026-10-19" data-count="591"><title>Week of 2026-10-19: 591 contributions</title></rect>
-<rect class="week-bar" x="445.358" y="154.946" width="6.623" height="53.054" rx="1" data-date="2026-10-26" data-count="599"><title>Week of 2026-10-26: 599 contributions</title></rect>
-<rect class="week-bar" x="454.189" y="162.563" width="6.623" height="45.437" rx="1" data-date="2026-11-02" data-count="513"><title>Week of 2026-11-02: 513 contributions</title></rect>
-<rect class="week-bar" x="463.019" y="152.643" width="6.623" height="55.357" rx="1" data-date="2026-11-09" data-count="625"><title>Week of 2026-11-09: 625 contributions</title></rect>
-<rect class="week-bar" x="471.849" y="164.511" width="6.623" height="43.489" rx="1" data-date="2026-11-16" data-count="491"><title>Week of 2026-11-16: 491 contributions</title></rect>
-<rect class="week-bar" x="480.679" y="175.937" width="6.623" height="32.063" rx="1" data-date="2026-11-23" data-count="362"><title>Week of 2026-11-23: 362 contributions</title></rect>
-<rect class="week-bar" x="489.509" y="188.603" width="6.623" height="19.397" rx="1" data-date="2026-11-30" data-count="219"><title>Week of 2026-11-30: 219 contributions</title></rect>
-<rect class="week-bar" x="498.34" y="190.64" width="6.623" height="17.36" rx="1" data-date="2026-12-07" data-count="196"><title>Week of 2026-12-07: 196 contributions</title></rect>
-<rect class="week-bar" x="507.17" y="202.951" width="6.623" height="5.049" rx="1" data-date="2026-12-14" data-count="57"><title>Week of 2026-12-14: 57 contributions</title></rect>
+<rect class="week-bar" x="445.358" y="154.769" width="6.623" height="53.231" rx="1" data-date="2026-10-26" data-count="601"><title>Week of 2026-10-26: 601 contributions</title></rect>
+<rect class="week-bar" x="454.189" y="161.766" width="6.623" height="46.234" rx="1" data-date="2026-11-02" data-count="522"><title>Week of 2026-11-02: 522 contributions</title></rect>
+<rect class="week-bar" x="463.019" y="151.757" width="6.623" height="56.243" rx="1" data-date="2026-11-09" data-count="635"><title>Week of 2026-11-09: 635 contributions</title></rect>
+<rect class="week-bar" x="471.849" y="161.146" width="6.623" height="46.854" rx="1" data-date="2026-11-16" data-count="529"><title>Week of 2026-11-16: 529 contributions</title></rect>
+<rect class="week-bar" x="480.679" y="174.874" width="6.623" height="33.126" rx="1" data-date="2026-11-23" data-count="374"><title>Week of 2026-11-23: 374 contributions</title></rect>
+<rect class="week-bar" x="489.509" y="187.983" width="6.623" height="20.017" rx="1" data-date="2026-11-30" data-count="226"><title>Week of 2026-11-30: 226 contributions</title></rect>
+<rect class="week-bar" x="498.34" y="189.489" width="6.623" height="18.511" rx="1" data-date="2026-12-07" data-count="209"><title>Week of 2026-12-07: 209 contributions</title></rect>
+<rect class="week-bar" x="507.17" y="200.029" width="6.623" height="7.971" rx="1" data-date="2026-12-14" data-count="90"><title>Week of 2026-12-14: 90 contributions</title></rect>
 </g>
     <g font-size="12" fill="#A4A4AE"><text x="48" y="228">16 Dec 2025</text><text x="516" y="228" text-anchor="end">15 Dec 2026</text>
       <text x="24" y="262">Updated 15 Dec 2026 UTC</text>
