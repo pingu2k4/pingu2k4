@@ -122,7 +122,7 @@ AI is central to my day-to-day engineering. I use **Codex, Claude and T3 Code** 
 
 Activity across my profile and PinguApps, including private GitHub contributions. Work hosted on Azure DevOps isn't included.
 
-Account activity totals include public activity and private activity in my account, PinguApps, OmniaBI, PinguAppsPlayground and Pink-Pixel. Contribution charts include the anonymized private counts shared on my GitHub profile.
+Account activity totals include public activity and private activity in my account, PinguApps, OmniaBI, PinguAppsPlayground and PinkStamp. Contribution charts include the anonymized private counts shared on my GitHub profile.
 
 <p align="center">
   <picture>
