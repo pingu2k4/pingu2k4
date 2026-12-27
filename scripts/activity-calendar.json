@@ -1,13 +1,9 @@
 {
   "source": "Live GitHub profile calendars, including publicly shared private contribution counts",
-  "capturedAt": "2026-12-26T13:41:46.3834329Z",
-  "start": "2025-12-27",
-  "end": "2026-12-26",
+  "capturedAt": "2026-12-27T10:20:51.5543374Z",
+  "start": "2025-12-28",
+  "end": "2026-12-27",
   "days": [
-    {
-      "date": "2025-12-27",
-      "count": 19
-    },
     {
       "date": "2025-12-28",
       "count": 17
@@ -1462,7 +1458,11 @@
     },
     {
       "date": "2026-12-26",
-      "count": 72
+      "count": 81
+    },
+    {
+      "date": "2026-12-27",
+      "count": 10
     }
   ],
   "annual": 9620,
@@ -1478,8 +1478,8 @@
     "2023": 934,
     "2024": 4460,
     "2025": 3563,
-    "2026": 9562
+    "2026": 9581
   },
-  "lifetime": 20043,
+  "lifetime": 20062,
   "automationVerified": true
 }
