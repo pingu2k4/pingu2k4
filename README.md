@@ -140,7 +140,7 @@ Account activity totals include public activity and private activity in my accou
   </picture>
 </p>
 
-Calendar updated: 31 December 2026. Account, repository and package statistics refresh daily.
+Calendar updated: 1 January 2027. Account, repository and package statistics refresh daily.
 
 ## Get in touch
 
